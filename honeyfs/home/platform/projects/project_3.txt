@@ -1,0 +1,3 @@
+Repo: git@git.internal.local:team/project-3.git
+Token ref: d5ed009752ed5d3891a52eb6
+CI: jenkins

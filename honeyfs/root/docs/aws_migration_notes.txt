@@ -1,0 +1,4 @@
+AWS account alias: acme-platform
+Region: eu-central-1
+Rotate old IAM access keys after cutover.
+Temporary Slack token: xoxb-15fbc2n0ca9zud3rvbrfp9pb

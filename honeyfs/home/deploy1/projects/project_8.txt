@@ -1,0 +1,3 @@
+Repo: git@git.internal.local:team/project-8.git
+Token ref: efd0842e680908ea7542140d
+CI: jenkins

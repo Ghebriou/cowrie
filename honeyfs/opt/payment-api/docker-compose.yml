@@ -1,0 +1,11 @@
+services:
+  web:
+    image: registry.internal.local/payment-api:latest
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8080:8080"
+  db:
+    image: mysql:8.0
+  redis:
+    image: redis:7-alpine

@@ -1,0 +1,6 @@
+{
+  "storage-driver": "overlay2",
+  "debug": false,
+  "log-driver": "json-file",
+  "live-restore": true
+}

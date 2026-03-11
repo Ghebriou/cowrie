@@ -1,0 +1,5 @@
+[user]
+    name = Deploy1 Acme
+    email = deploy1@company.local
+[core]
+    editor = vim

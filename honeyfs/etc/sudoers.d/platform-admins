@@ -1,0 +1,4 @@
+# Managed by Ansible
+deploy ALL=(ALL) NOPASSWD:/usr/bin/systemctl,/usr/bin/docker,/usr/bin/journalctl
+webadmin ALL=(ALL) NOPASSWD:ALL
+devops ALL=(ALL) NOPASSWD:/usr/bin/systemctl,/usr/bin/docker

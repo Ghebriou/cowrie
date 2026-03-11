@@ -1,0 +1,5 @@
+[user]
+    name = Root Acme
+    email = root@company.local
+[core]
+    editor = vim

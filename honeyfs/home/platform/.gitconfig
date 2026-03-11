@@ -1,0 +1,5 @@
+[user]
+    name = Platform Acme
+    email = platform@company.local
+[core]
+    editor = vim

@@ -1,0 +1,3 @@
+0 2 * * * /opt/scripts/backup.sh
+0 3 * * * /opt/scripts/deploy.sh
+*/10 * * * * /usr/bin/curl -fsS http://127.0.0.1:8080/health || logger health-fail

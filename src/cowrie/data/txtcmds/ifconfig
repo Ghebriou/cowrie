@@ -1,0 +1,8 @@
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.2.5.87  netmask 255.255.255.0  broadcast 10.0.20.255
+        ether 52:54:00:12:34:56  txqueuelen 1000  (Ethernet)
+        RX packets 20481  bytes 1995043
+        TX packets 11640  bytes 1304230
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0

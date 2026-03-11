@@ -1,0 +1,4 @@
+replicaCount: 4
+image:
+  repository: registry.internal.local/payment-api
+  tag: latest

@@ -1,0 +1,4 @@
+- rotate old AWS keys after migration
+- update kubeconfig for new cluster endpoint
+- validate nightly DB backups
+- clean deprecated GitLab runner tokens

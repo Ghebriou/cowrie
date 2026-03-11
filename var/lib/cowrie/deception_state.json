@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-03-11T03:57:35.665022+00:00",
+  "company": "Acme",
+  "env": "production",
+  "hostname": "edge-prod-04",
+  "domain": "company.local",
+  "fqdn": "edge-prod-04.company.local",
+  "ip": "10.20.62.6",
+  "gateway": "10.20.62.1",
+  "region": "eu-central-1",
+  "os_name": "Ubuntu 22.04.4 LTS",
+  "kernel": "5.15.0-105-generic",
+  "cpu_model": "Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz",
+  "cpu_cores": 16,
+  "mem_total_mb": 8192,
+  "disk_root_gb": 120,
+  "disk_var_gb": 260,
+  "api_app": "payment-api",
+  "web_app": "admin-ui",
+  "db_name": "payment_api",
+  "db_user": "webapp",
+  "db_password": "Web#Prod2027x",
+  "jwt_secret": "872bbef8741b633d7bd0f5a33be030c67a306fe81556352b",
+  "aws_access_key": "AKIADHTDQ07DCKM7ZAQQ",
+  "aws_secret_key": "HbseH34LiFDTBF0undrrX522IQsh0ab7s21g9wC0",
+  "slack_token": "xoxb-15fbc2n0ca9zud3rvbrfp9pb",
+  "github_token": "ghp_Kb5Pecv18OK5CES8MXzyF06ivAxvINB87Fy1",
+  "ci_system": "jenkins",
+  "language": "node",
+  "k8s_cluster": "platform-prod",
+  "internal_hosts": [
+    "db01.internal.local",
+    "db02.internal.local",
+    "redis01.internal.local",
+    "git.internal.local",
+    "vault.internal.local",
+    "k8s-master-01.internal.local",
+    "runner-01.internal.local",
+    "grafana.internal.local",
+    "prometheus.internal.local",
+    "logstash.internal.local",
+    "artifactory.internal.local",
+    "registry.internal.local"
+  ],
+  "users": [
+    {
+      "username": "root",
+      "password": "Admin#2026X",
+      "uid": 0,
+      "gid": 0,
+      "gecos": "root",
+      "home": "/root",
+      "shell": "/bin/bash"
+    },
+    {
+      "username": "sysadmin1",
+      "password": "Prod@20277",
+      "uid": 1000,
+      "gid": 1000,
+      "gecos": "System Administrator",
+      "home": "/home/sysadmin1",
+      "shell": "/bin/bash"
+    },
+    {
+      "username": "backup1",
+      "password": "Secure@20279",
+      "uid": 1001,
+      "gid": 1001,
+      "gecos": "Backup Operator",
+      "home": "/home/backup1",
+      "shell": "/bin/bash"
+    },
+    {
+      "username": "devops2",
+      "password": "Deploy!20279",
+      "uid": 1002,
+      "gid": 1002,
+      "gecos": "DevOps Engineer",
+      "home": "/home/devops2",
+      "shell": "/bin/bash"
+    },
+    {
+      "username": "platform",
+      "password": "Deploy#2027X",
+      "uid": 1003,
+      "gid": 1003,
+      "gecos": "Platform Engineer",
+      "home": "/home/platform",
+      "shell": "/bin/bash"
+    },
+    {
+      "username": "deploy1",
+      "password": "Ops@2028x",
+      "uid": 1004,
+      "gid": 1004,
+      "gecos": "Deployment User",
+      "home": "/home/deploy1",
+      "shell": "/bin/bash"
+    }
+  ],
+  "cronjobs": [
+    "0 2 * * * /opt/scripts/backup.sh",
+    "0 3 * * * /opt/scripts/deploy.sh",
+    "*/10 * * * * /usr/bin/curl -fsS http://127.0.0.1:8080/health || logger health-fail",
+    "17 4 * * 1 find /var/log/nginx -type f -name '*.log' -mtime +14 -delete"
+  ]
+}

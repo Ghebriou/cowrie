@@ -1,0 +1,5 @@
+[user]
+    name = Devops2 Acme
+    email = devops2@company.local
+[core]
+    editor = vim

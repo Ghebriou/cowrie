@@ -1,0 +1,4 @@
+Internal report 1
+Owner: root
+Ref: 90429bececb325da
+Host: edge-prod-04.company.local

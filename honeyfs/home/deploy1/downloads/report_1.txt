@@ -1,0 +1,4 @@
+Internal report 1
+Owner: deploy1
+Ref: a27afb20d35b5fcb
+Host: edge-prod-04.company.local

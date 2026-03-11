@@ -1,0 +1,7 @@
+---
+- name: Deploy payment-api
+  hosts: web
+  become: true
+  tasks:
+    - name: Pull image
+      shell: docker-compose pull

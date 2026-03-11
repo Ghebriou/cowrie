@@ -1,0 +1,5 @@
+[user]
+    name = Backup1 Acme
+    email = backup1@company.local
+[core]
+    editor = vim

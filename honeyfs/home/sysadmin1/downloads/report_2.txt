@@ -1,0 +1,4 @@
+Internal report 2
+Owner: sysadmin1
+Ref: 76c490252efc7ecb
+Host: edge-prod-04.company.local

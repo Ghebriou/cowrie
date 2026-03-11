@@ -1,0 +1,3 @@
+Summary: observability dashboard notes
+Assigned to: devops2
+Status: open

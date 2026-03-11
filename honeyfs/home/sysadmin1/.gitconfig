@@ -1,0 +1,5 @@
+[user]
+    name = Sysadmin1 Acme
+    email = sysadmin1@company.local
+[core]
+    editor = vim

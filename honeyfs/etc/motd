@@ -1,7 +1,4 @@
-
-The programs included with the Debian GNU/Linux system are free software;
-the exact distribution terms for each program are described in the
-individual files in /usr/share/doc/*/copyright.
-
-Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
-permitted by applicable law.
+Welcome to edge-prod-04.company.local
+Managed by Acme Platform Engineering
+Last security patch window: 2026-03-01
+Open incidents: WEB-218, OPS-144

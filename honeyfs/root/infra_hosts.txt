@@ -1,0 +1,12 @@
+db01.internal.local
+db02.internal.local
+redis01.internal.local
+git.internal.local
+vault.internal.local
+k8s-master-01.internal.local
+runner-01.internal.local
+grafana.internal.local
+prometheus.internal.local
+logstash.internal.local
+artifactory.internal.local
+registry.internal.local

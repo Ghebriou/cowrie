@@ -1,7 +1,9 @@
-127.0.0.1	localhost
-127.0.1.1	nas3
-
-# The following lines are desirable for IPv6 capable hosts
-::1     localhost ip6-localhost ip6-loopback
-ff02::1 ip6-allnodes
-ff02::2 ip6-allrouters
+127.0.0.1 localhost
+127.0.1.1 edge-prod-04
+10.20.62.6 edge-prod-04.company.local edge-prod-04
+10.0.10.10 git.internal.local git
+10.0.10.11 vault.internal.local vault
+10.0.10.12 db01.internal.local db01
+10.0.10.13 redis01.internal.local redis01
+10.0.10.14 k8s-master-01.internal.local k8s-master-01
+10.0.10.15 registry.internal.local registry

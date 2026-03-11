@@ -1,0 +1,8 @@
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.1 169000 11000 ?        Ss   Mar05   0:01 /sbin/init
+root       540  0.0  0.2  15844  5500 ?        Ss   Mar05   0:00 /usr/sbin/sshd -D
+www-data   820  0.2  1.1 232000 44000 ?        S    Mar05   0:12 nginx: worker process
+mysql      932  0.4  3.2 912000 128000 ?       Sl   Mar05   1:34 /usr/sbin/mysqld
+root      1102  0.1  0.9 552000 36000 ?        Sl   Mar05   0:28 /usr/bin/dockerd
+redis     1230  0.2  0.5  68200 22000 ?        Ssl  Mar05   0:11 redis-server *:6379
+monitor2   1410  0.0  0.3  12000  4200 pts/0    Ss   10:42   0:00 -bash
