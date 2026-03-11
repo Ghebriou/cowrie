@@ -65,12 +65,8 @@ Docker
 
 * To get started quickly and give Cowrie a try, run::
 
-    $ docker run -p 2222:2222 cowrie/cowrie:latest
-    $ ssh -p 2222 root@localhost
-
-* To just make it locally, run::
-
-    $ make docker-build
+    $ docker compose up -d
+    $ ssh -p 2222 root@targetmachine
 
 PyPI
 *****************************************
